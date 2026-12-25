@@ -88,7 +88,7 @@ define('DB_PASS', 'yourpassword');
 Place your `.ttf` font files in `assets/fonts/` and register them in `includes/funciones.php` → `allowed_fonts()` and `font_path()`.
 
 Fonts known to work with shared hosting FreeType (static, non-variable):
-- **Courier Prime** — [jster.net](https://jster.net/font/courier-prime)
+- **Courier Prime** — [Google Fonts](https://fonts.google.com/specimen/Courier+Prime)
 - **Roboto** (2017 static release) — [GitHub releases](https://github.com/googlefonts/roboto/releases/tag/v2.138)
 - Liberation Sans, DejaVu Sans — available as system packages (`fonts-liberation`, `fonts-dejavu`)
 
